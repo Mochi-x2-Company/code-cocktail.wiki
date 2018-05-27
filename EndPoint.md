@@ -4,9 +4,9 @@
   - ```POST``` : ユーザーの新規作成
 
 ### ユーザー ID指定
-- ```/user/;id=n```
+- ```/user/:id```
   - ```GET``` : ユーザー情報の取得
-  - ```POST``` : 
+  - ```POST`` : Coming soon...
   - ```PUT``` : ユーザー情報の更新
   - ```DELETE``` : ユーザーの削除
 
@@ -16,9 +16,9 @@
   - ```POST``` : コンテストの新規作成
 
 ### コンテスト ID指定
-- ```/contest/;id=n```
+- ```/contest/id```
   - ```GET``` : コンテスト問題一覧の取得
-  - ```POST``` : 
+  - ```POST``` : comming soon...
   - ```PUT``` : コンテストの更新(rename等)
   - ```DELETE``` : コンテストの削除
 
@@ -28,9 +28,9 @@
   - ```POST``` : チームの新規作成
 
 ### チーム ID指定
-- ```/contest/team/;id=n```
+- ```/contest/team/:id```
   - ```GET``` : チーム情報の取得
-  - ```POST``` : 
+  - ```POST``` : coming soom...
   - ```PUT``` : チーム情報の更新
   - ```DELETE``` : チームの削除
 
@@ -40,9 +40,9 @@
   - ```POST``` : 問題の新規作成
 
 ### 問題 ID指定
-- ```/question/;id=n```
+- ```/question/:id```
   - ```GET``` : 問題詳細の取得
-  - ```POST``` : 
+  - ```POST``` : coming soom...
   - ```PUT``` : 問題の更新
   - ```DELETE``` : 問題の削除
 
