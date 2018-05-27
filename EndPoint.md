@@ -67,3 +67,14 @@
     └ output ┬ stdout
              └ error
     ```
+## 静的ファイル
+- ```/index.html```
+  - トップページ
+- /client.html
+  - 問題選択
+  - ユーザ情報表示
+  - チーム作成
+- /code.html
+  - コーディング
+- /admin.html
+  - 問題データの登録等
