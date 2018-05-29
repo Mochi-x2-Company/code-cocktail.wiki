@@ -6,7 +6,7 @@
 ### ユーザー ID指定
 - ```/user/:id```
   - ```GET``` : ユーザー情報の取得
-  - ```POST`` : Coming soon...
+  - ```POST``` : Coming soon...
   - ```PUT``` : ユーザー情報の更新
   - ```DELETE``` : ユーザーの削除
 
