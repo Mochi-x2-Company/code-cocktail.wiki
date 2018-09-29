@@ -16,7 +16,7 @@
   - ```POST``` : コンテストの新規作成
 
 ### コンテスト ID指定
-- ```/contest/id```
+- ```/contest/:id```
   - ```GET``` : コンテスト問題一覧の取得
   - ```POST``` : comming soon...
   - ```PUT``` : コンテストの更新(rename等)
